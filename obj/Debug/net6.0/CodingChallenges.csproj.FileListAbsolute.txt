@@ -1,0 +1,15 @@
+G:\Coding\CodingChallenges\bin\Debug\net6.0\CodingChallenges.exe
+G:\Coding\CodingChallenges\bin\Debug\net6.0\CodingChallenges.deps.json
+G:\Coding\CodingChallenges\bin\Debug\net6.0\CodingChallenges.runtimeconfig.json
+G:\Coding\CodingChallenges\bin\Debug\net6.0\CodingChallenges.dll
+G:\Coding\CodingChallenges\bin\Debug\net6.0\CodingChallenges.pdb
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.csproj.AssemblyReference.cache
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.GeneratedMSBuildEditorConfig.editorconfig
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.AssemblyInfoInputs.cache
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.AssemblyInfo.cs
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.csproj.CoreCompileInputs.cache
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.dll
+G:\Coding\CodingChallenges\obj\Debug\net6.0\refint\CodingChallenges.dll
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.pdb
+G:\Coding\CodingChallenges\obj\Debug\net6.0\CodingChallenges.genruntimeconfig.cache
+G:\Coding\CodingChallenges\obj\Debug\net6.0\ref\CodingChallenges.dll

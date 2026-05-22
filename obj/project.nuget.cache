@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "lS6tqp/Q5Po=",
+  "success": true,
+  "projectFilePath": "G:\\Coding\\CodingChallenges\\CodingChallenges.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Muham\\.nuget\\packages\\skiasharp\\3.119.2\\skiasharp.3.119.2.nupkg.sha512",
+    "C:\\Users\\Muham\\.nuget\\packages\\skiasharp.nativeassets.macos\\3.119.2\\skiasharp.nativeassets.macos.3.119.2.nupkg.sha512",
+    "C:\\Users\\Muham\\.nuget\\packages\\skiasharp.nativeassets.win32\\3.119.2\\skiasharp.nativeassets.win32.3.119.2.nupkg.sha512"
+  ],
+  "logs": []
+}
