@@ -2,9 +2,9 @@
 
 Requires the .NET 10 SDK.
 
-Dependencies:
+Install the following dependencies:
 
-- SkiaSharp
+dotnet add package SkiaSharp
 
 ## Build
 
